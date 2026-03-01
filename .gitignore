@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.log
+benchmarks/logs/*.log
+*.env
+*.key
+*.pem
+*.pfx
+private_assets/
+weights/
+__pycache__/
+*.pyc
